@@ -18,7 +18,7 @@ clap = { version = "4.6", features = ["derive"] }
 crossbeam-channel = "0.5"
 directories = "6"
 enigo = "0.6.1"
-global-hotkey = "0.10"
+global-hotkey = "0.11"
 gpui-icons = "=0.7.0"
 gpui-kit = "=0.10.0"
 gpui-pre = "=0.3.12"
